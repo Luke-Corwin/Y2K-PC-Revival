@@ -2,65 +2,43 @@
 
 ## Project Goal
 
-Restore this approximately 2006 Antec PC while preserving its original Y2K appearance. The finished computer should be reliable, affordable and useful while retaining as much original hardware as practical.
+Restore this approximately 2006 Antec PC while preserving its original Y2K appearance. Keep the project affordable and retain as much original hardware as practical.
 
-## Phase 1: Document
+## Work Completed
 
-* Photograph the computer before making changes.
-* Identify all visible components.
-* Record model numbers and original specifications.
-* Document the computer’s initial physical condition.
+- Cleaned dust from the case and internal components.
+- Inspected visible cables and hardware.
+- Fixed the front-panel issue and reached the BIOS.
+- Successfully booted into Windows.
+- Fully reassembled the PC.
 
-## Phase 2: Inspect
+## Phase 1 — Finish Documenting the Hardware
 
-* Check for damaged wires, corrosion and loose parts.
-* Inspect the motherboard for swollen or leaking capacitors.
-* Check fans for damage.
-* Inspect the power supply externally without opening it.
-* Confirm that all connections are secure.
+- Record the Windows version, CPU model, installed RAM and detected storage.
+- Identify the exact motherboard model, Antec case model and expansion cards.
+- Use existing photos and system information for identification. Check physical labels the next time the case needs to be opened.
 
-## Phase 3: Test
+## Phase 2 — Verify Reliable Startup
 
-* Attempt the first startup with only essential peripherals connected.
-* Confirm whether the computer reaches the BIOS.
-* Record the detected CPU, RAM and storage.
-* Test whether the original operating system boots.
-* Avoid connecting Windows XP directly to the internet.
+- Test several cold boots and restarts with the PC fully assembled.
+- Record whether the monitor displays an image and Windows loads each time.
+- If the “No Input” message returns, record the monitor input, cable and PC video port in use.
 
-## Phase 4: Disassemble and Clean
+## Phase 3 — Check Hardware Health
 
-* Photograph cables and components before removing them.
-* Remove dust while preventing fans from spinning.
-* Identify the RAM, expansion cards and optical drive.
-* Clean the case, fans and accessible components.
-* Reinstall and reconnect the original hardware.
+- Back up important data from the original drives.
+- Check both drives' SMART status and run a memory test.
+- Record idle temperatures and check the case fans.
+- Test USB, audio, networking, the optical drive and front-panel controls.
+- Record results in [benchmarks](benchmarks/README.md).
 
-## Phase 5: Evaluate
+## Phase 4 — Decide How to Use the PC
 
-Test the following:
-
-* Startup reliability
-* CPU and system temperatures
-* Memory stability
-* Hard-drive health
-* Optical drive
-* USB ports
-* Audio and networking
-* Case fans and controls
-
-## Phase 6: Plan Upgrades
-
-Only purchase upgrades after the original hardware has been identified and tested. Prioritize reliability, affordability and compatibility while preserving the computer’s Y2K appearance.
-
-## Phase 7: Add a Custom Feature
-
-Possible programming features include:
-
-* Hardware-monitoring dashboard
-* Automated benchmark scripts
-* Custom backup utility
-* Raspberry Pi Pico or ESP32 system-statistics display
+- Use the test results to decide whether any hardware needs replacement.
+- Keep upgrades affordable and preserve the original appearance.
+- Consider Home Assistant once the PC's hardware, reliability and suitability for continuous use are known.
+- Consider a hardware monitoring dashboard or a Pico or ESP32 system status display as a custom feature.
 
 ## Completion Goal
 
-The project is complete when the computer is clean, documented, stable and useful while still maintaining its original Y2K identity.
+The PC starts reliably, its hardware is documented and tested, and it can handle its intended use while keeping its original appearance.
